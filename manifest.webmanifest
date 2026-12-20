@@ -1,0 +1,10 @@
+{
+  "name": "Modo Volante",
+  "short_name": "Volante",
+  "description": "Convierte tu teléfono en un volante.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#0f131a",
+  "theme_color": "#0f131a",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
